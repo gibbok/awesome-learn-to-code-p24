@@ -66,6 +66,7 @@
 ## 📖 Free Books & Courses
 
 - [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) - A massive multilingual list of free books and courses; one of GitHub's most-starred repos.
+- [The Concise TypeScript Book](https://github.com/gibbok/typescript-book) - A free and open-source TypeScript book that guides beginners from fundamentals to advanced concepts.
 - [Awesome](https://github.com/sindresorhus/awesome) - The master index of "awesome" curated lists on nearly every tech topic.
 - [Pro Git](https://github.com/progit/progit2) - The full, free Pro Git book that teaches Git from the ground up.
 - [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) - A free deep-dive book series that finally makes JavaScript's core click.
