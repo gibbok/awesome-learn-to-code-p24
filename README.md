@@ -203,6 +203,7 @@
 - [Git Cheat Sheet](https://github.com/arslanbilal/git-cheat-sheet) - A tidy reference of Git and Git-flow commands.
 - [Visualizing Git](https://github.com/git-school/visualizing-git) - A browser tool that draws the commit graph as you run Git commands.
 - [Awesome README](https://github.com/matiassingers/awesome-readme) - Examples and tips for writing great README files for your own projects.
+- [The Build Log Git guides](https://github.com/Georgefifth/journey/blob/master/guides/README.md) - Sixteen free Git guides for first commits, branching, merge conflicts, and practice.
 
 ## 💼 Coding Interview Prep
 
