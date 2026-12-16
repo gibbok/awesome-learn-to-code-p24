@@ -62,6 +62,7 @@
 - [Become a Full-Stack Web Developer](https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer) - A free, ordered resource path from HTML/CSS through full-stack topics.
 - [Design Patterns for Humans](https://github.com/kamranahmedse/design-patterns-for-humans) - Ultra-simplified, plain-English explanations of software design patterns.
 - [Awesome Design Patterns](https://github.com/DovAmir/awesome-design-patterns) - A curated catalog of design-pattern resources across languages and paradigms.
+- [Developer Toolkit A–Z](https://github.com/uniqueopensource/developerfieldbook) - Starter roadmaps and free setup guides to take you from choosing your first tools to building a project.
 
 ## 📖 Free Books & Courses
 
